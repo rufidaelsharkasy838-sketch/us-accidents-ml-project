@@ -1,0 +1,5 @@
+{
+  "model": "models/lightgbm_tuned.joblib",
+  "rows_explained": 1000,
+  "purpose": "representative SHAP background/explanation subset only; training remains full partition"
+}

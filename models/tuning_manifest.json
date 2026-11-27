@@ -1,0 +1,40 @@
+{
+  "selection_metric": "validation_macro_f1",
+  "validation_period": "2022-01-01 through 2022-06-30",
+  "candidates": [
+    {
+      "candidate": 0,
+      "params": {
+        "learning_rate": 0.08,
+        "num_leaves": 63,
+        "min_child_samples": 30,
+        "class_weight": null
+      },
+      "validation_macro_f1": 0.4008729448598667,
+      "seconds": 345.3451681137085
+    },
+    {
+      "candidate": 1,
+      "params": {
+        "learning_rate": 0.05,
+        "num_leaves": 127,
+        "min_child_samples": 20,
+        "class_weight": "balanced"
+      },
+      "validation_macro_f1": 0.41515680604270894,
+      "seconds": 410.19016432762146
+    }
+  ],
+  "selected": {
+    "candidate": 1,
+    "params": {
+      "learning_rate": 0.05,
+      "num_leaves": 127,
+      "min_child_samples": 20,
+      "class_weight": "balanced"
+    },
+    "validation_macro_f1": 0.41515680604270894,
+    "seconds": 410.19016432762146
+  },
+  "test_used": false
+}

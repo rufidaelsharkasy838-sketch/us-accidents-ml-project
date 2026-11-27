@@ -1,0 +1,10 @@
+{
+  "actions": [
+    "parse Start_Time as UTC-aware datetime",
+    "coerce numeric fields with invalid values to missing",
+    "impute inside the fitted preprocessing pipeline",
+    "drop only exact duplicate rows when a materialized cleaned partition is created",
+    "retain valid outliers and flag them for analysis"
+  ],
+  "note": "Global duplicate counts require a stable hash pass; within-chunk count is evidence only."
+}

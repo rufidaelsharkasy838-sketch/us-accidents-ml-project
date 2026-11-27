@@ -1,0 +1,8 @@
+{
+  "xgboost": {
+    "path": "models/xgboost_default.joblib",
+    "rows": 5714344,
+    "seconds": 434.76335525512695,
+    "rss_gb": 4.620063781738281
+  }
+}

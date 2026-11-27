@@ -1,0 +1,146 @@
+{
+  "models": [
+    {
+      "model": "lightgbm_tuned",
+      "accuracy": 0.7590196244103861,
+      "macro_f1": 0.4029371205962513,
+      "weighted_f1": 0.8176802043141874,
+      "class_1_recall": 0.0014150483068215087,
+      "class_4_recall": 0.6901940690450266,
+      "confusion_matrix": [
+        [
+          29,
+          16859,
+          3478,
+          128
+        ],
+        [
+          52,
+          786609,
+          18296,
+          210132
+        ],
+        [
+          10,
+          2847,
+          18267,
+          915
+        ],
+        [
+          3,
+          9443,
+          228,
+          21552
+        ]
+      ]
+    },
+    {
+      "model": "xgboost_default",
+      "accuracy": 0.9367735441494129,
+      "macro_f1": 0.4007455499490337,
+      "weighted_f1": 0.9147817778949757,
+      "class_1_recall": 0.00043915292280667515,
+      "class_4_recall": 0.010760263882661884,
+      "confusion_matrix": [
+        [
+          9,
+          19891,
+          594,
+          0
+        ],
+        [
+          12,
+          1006166,
+          7655,
+          1256
+        ],
+        [
+          0,
+          8541,
+          13493,
+          5
+        ],
+        [
+          0,
+          30746,
+          144,
+          336
+        ]
+      ]
+    },
+    {
+      "model": "lightgbm_default",
+      "accuracy": 0.9358422846898741,
+      "macro_f1": 0.3877574452019286,
+      "weighted_f1": 0.9131401830717842,
+      "class_1_recall": 0.0002927686152044501,
+      "class_4_recall": 0.002049574072887978,
+      "confusion_matrix": [
+        [
+          6,
+          19991,
+          497,
+          0
+        ],
+        [
+          260,
+          1006829,
+          6947,
+          1053
+        ],
+        [
+          0,
+          9946,
+          12091,
+          2
+        ],
+        [
+          9,
+          31014,
+          139,
+          64
+        ]
+      ]
+    },
+    {
+      "model": "sgd_default",
+      "accuracy": 0.9078493967936755,
+      "macro_f1": 0.2542700780245863,
+      "weighted_f1": 0.8892380308824411,
+      "class_1_recall": 0.0003415633844051918,
+      "class_4_recall": 0.035130980593095495,
+      "confusion_matrix": [
+        [
+          7,
+          20465,
+          5,
+          17
+        ],
+        [
+          3348,
+          987104,
+          1241,
+          23396
+        ],
+        [
+          97,
+          20939,
+          302,
+          701
+        ],
+        [
+          106,
+          29954,
+          69,
+          1097
+        ]
+      ]
+    }
+  ],
+  "findings": [
+    "All models are strongly affected by the target imbalance.",
+    "Severity 2 dominates predictions and has high recall.",
+    "Severity 1 and 4 have weak recall and are frequently confused with Severity 2; this is the principal reliability limitation.",
+    "Macro F1 and per-class recall are more informative than accuracy for this application."
+  ]
+}

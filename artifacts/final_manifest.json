@@ -1,0 +1,49 @@
+{
+  "dataset": {
+    "path": "data/raw/US_Accidents_March23.csv",
+    "rows": 7728394,
+    "columns": 46,
+    "train_rows": 5714344,
+    "test_rows": 1088848
+  },
+  "models": [
+    "models/lightgbm_default.joblib",
+    "models/lightgbm_tuned.joblib",
+    "models/sgd_default.joblib",
+    "models/xgboost_default.joblib"
+  ],
+  "test_metrics": {
+    "sgd_default": {
+      "n": 1088848,
+      "accuracy": 0.9078493967936755,
+      "macro_f1": 0.2542700780245863,
+      "weighted_f1": 0.8892380308824411
+    },
+    "lightgbm_default": {
+      "n": 1088848,
+      "accuracy": 0.9358422846898741,
+      "macro_f1": 0.3877574452019286,
+      "weighted_f1": 0.9131401830717842
+    },
+    "xgboost_default": {
+      "n": 1088848,
+      "accuracy": 0.9367735441494129,
+      "macro_f1": 0.4007455499490337,
+      "weighted_f1": 0.9147817778949757
+    },
+    "lightgbm_tuned": {
+      "n": 1088848,
+      "accuracy": 0.7590196244103861,
+      "macro_f1": 0.4029371205962513,
+      "weighted_f1": 0.8176802043141874
+    }
+  },
+  "tuning": "models/tuning_manifest.json",
+  "shap": [
+    "artifacts/explainability/shap_summary_class_2.png",
+    "artifacts/explainability/shap_global_importance.png"
+  ],
+  "report_pdf": "reports/final_report.pdf",
+  "tests": "2 passed",
+  "streamlit_smoke": "HTTP 200 on 127.0.0.1:8501"
+}

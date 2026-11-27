@@ -1,0 +1,177 @@
+{
+  "path": "data/raw/US_Accidents_March23.csv",
+  "bytes": 3058183727,
+  "columns": [
+    "ID",
+    "Source",
+    "Severity",
+    "Start_Time",
+    "End_Time",
+    "Start_Lat",
+    "Start_Lng",
+    "End_Lat",
+    "End_Lng",
+    "Distance(mi)",
+    "Description",
+    "Street",
+    "City",
+    "County",
+    "State",
+    "Zipcode",
+    "Country",
+    "Timezone",
+    "Airport_Code",
+    "Weather_Timestamp",
+    "Temperature(F)",
+    "Wind_Chill(F)",
+    "Humidity(%)",
+    "Pressure(in)",
+    "Visibility(mi)",
+    "Wind_Direction",
+    "Wind_Speed(mph)",
+    "Precipitation(in)",
+    "Weather_Condition",
+    "Amenity",
+    "Bump",
+    "Crossing",
+    "Give_Way",
+    "Junction",
+    "No_Exit",
+    "Railway",
+    "Roundabout",
+    "Station",
+    "Stop",
+    "Traffic_Calming",
+    "Traffic_Signal",
+    "Turning_Loop",
+    "Sunrise_Sunset",
+    "Civil_Twilight",
+    "Nautical_Twilight",
+    "Astronomical_Twilight"
+  ],
+  "n_columns": 46,
+  "expected_columns": 46,
+  "rows": 7728394,
+  "missing_values": {
+    "ID": 0,
+    "Source": 0,
+    "Severity": 0,
+    "Start_Time": 0,
+    "End_Time": 0,
+    "Start_Lat": 0,
+    "Start_Lng": 0,
+    "End_Lat": 3402762,
+    "End_Lng": 3402762,
+    "Distance(mi)": 0,
+    "Description": 5,
+    "Street": 10869,
+    "City": 253,
+    "County": 0,
+    "State": 0,
+    "Zipcode": 1915,
+    "Country": 0,
+    "Timezone": 7808,
+    "Airport_Code": 22635,
+    "Weather_Timestamp": 120228,
+    "Temperature(F)": 163853,
+    "Wind_Chill(F)": 1999019,
+    "Humidity(%)": 174144,
+    "Pressure(in)": 140679,
+    "Visibility(mi)": 177098,
+    "Wind_Direction": 175206,
+    "Wind_Speed(mph)": 571233,
+    "Precipitation(in)": 2203586,
+    "Weather_Condition": 173459,
+    "Amenity": 0,
+    "Bump": 0,
+    "Crossing": 0,
+    "Give_Way": 0,
+    "Junction": 0,
+    "No_Exit": 0,
+    "Railway": 0,
+    "Roundabout": 0,
+    "Station": 0,
+    "Stop": 0,
+    "Traffic_Calming": 0,
+    "Traffic_Signal": 0,
+    "Turning_Loop": 0,
+    "Sunrise_Sunset": 23246,
+    "Civil_Twilight": 23246,
+    "Nautical_Twilight": 23246,
+    "Astronomical_Twilight": 23246
+  },
+  "severity_counts": {
+    "2": 6156981,
+    "3": 1299337,
+    "1": 67366,
+    "4": 204710
+  },
+  "within_chunk_duplicates": 0,
+  "numeric_ranges": {
+    "Wind_Speed(mph)": {
+      "min": 0.0,
+      "max": 241.7,
+      "invalid_numeric": 0
+    },
+    "End_Lat": {
+      "min": 25.130927,
+      "max": 48.12237,
+      "invalid_numeric": 0
+    },
+    "Start_Lng": {
+      "min": -123.813927,
+      "max": -81.550728,
+      "invalid_numeric": 0
+    },
+    "Temperature(F)": {
+      "min": 3.2,
+      "max": 114.1,
+      "invalid_numeric": 0
+    },
+    "End_Lng": {
+      "min": -123.52616,
+      "max": -67.849851,
+      "invalid_numeric": 0
+    },
+    "Humidity(%)": {
+      "min": 4.0,
+      "max": 100.0,
+      "invalid_numeric": 0
+    },
+    "Precipitation(in)": {
+      "min": 0.0,
+      "max": 0.55,
+      "invalid_numeric": 0
+    },
+    "Severity": {
+      "min": 1.0,
+      "max": 4.0,
+      "invalid_numeric": 0
+    },
+    "Distance(mi)": {
+      "min": 0.0,
+      "max": 51.13,
+      "invalid_numeric": 0
+    },
+    "Visibility(mi)": {
+      "min": 0.1,
+      "max": 80.0,
+      "invalid_numeric": 0
+    },
+    "Wind_Chill(F)": {
+      "min": -8.4,
+      "max": 107.0,
+      "invalid_numeric": 0
+    },
+    "Pressure(in)": {
+      "min": 2.98,
+      "max": 33.04,
+      "invalid_numeric": 0
+    },
+    "Start_Lat": {
+      "min": 32.542587,
+      "max": 41.428753,
+      "invalid_numeric": 0
+    }
+  }
+}
